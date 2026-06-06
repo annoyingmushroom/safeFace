@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Face image datasets (privacy - never commit real faces)
+known_faces/
+stranger_photos/
+
+# Large model file (binary, too big for git)
+shape_predictor_6*.dat
+
+# Logs (auto-generated)
+door_log.csv
+
+# Environment & secrets
+.env
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
